@@ -35,5 +35,6 @@ python scraper.py
 ## 📌 Notes
 * Uses Selenium due to dynamic content
 * Includes error handling and data cleaning
-* Uses Selenium due to dynamic content
-* Includes error handling and data cleaning
+
+## 📷 Sample Output
+<img width="918" height="669" alt="image" src="https://github.com/user-attachments/assets/1eac0b05-a2be-463d-bee4-f9f507bb966a" />
